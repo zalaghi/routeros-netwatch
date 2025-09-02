@@ -1,0 +1,17 @@
+name = "routeros-netwatch"
+main = "src/index.ts"
+compatibility_date = "2025-09-02"
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[[kv_namespaces]]
+binding = "STATUS_KV"
+id = "<YOUR_KV_NAMESPACE_ID>"
+
+# Prefer secrets via `wrangler secret put ...`
+# [vars]
+# ADMIN_SECRET = "mysupersecretpassword"
+# ROUTER_SHARED_SECRET = "sharedsecret"
+# TELEGRAM_BOT_TOKEN = ""
+# TELEGRAM_CHAT_ID = ""
