@@ -114,6 +114,7 @@ tr.group:hover{background:rgba(255,255,255,0.05)}
 pre{white-space:pre-wrap;word-wrap:break-word}
 .countpill{display:inline-block;padding:0 8px;border:1px solid var(--border);border-radius:999px;margin-left:8px;font-size:12px}
 .downpill{border-color:#ef4444;color:#ef4444}
+@media(max-width:640px){.container{padding:0 12px}.header{flex-direction:column;align-items:stretch;gap:8px}.header .toolbar{justify-content:flex-start}.card .toolbar{flex-direction:column;align-items:stretch;gap:8px}.card .toolbar input,.card .toolbar select,.card .toolbar button{width:100%}#ref{display:block;margin-top:4px;order:99}.card>table{display:block;width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;white-space:nowrap}th,td{padding:8px}}
 </style>
 </head>
 <body>
